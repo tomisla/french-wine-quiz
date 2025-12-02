@@ -1,0 +1,443 @@
+
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <title>Kviz: Uvod u francuska vina</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 1.5rem;
+      line-height: 1.6;
+      background: #f5f5f7;
+    }
+    h1, h2 {
+      text-align: center;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    .question {
+      margin-bottom: 1.2rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid #eee;
+    }
+    .question:last-child {
+      border-bottom: none;
+    }
+    .question-title {
+      font-weight: 600;
+      margin-bottom: 0.3rem;
+    }
+    .answers label {
+      display: block;
+      margin: 0.15rem 0;
+      cursor: pointer;
+    }
+    button {
+      padding: 0.8rem 1.6rem;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: 600;
+      margin-right: 0.5rem;
+    }
+    #checkBtn {
+      background: #1d4ed8;
+      color: white;
+    }
+    #resetBtn {
+      background: #e5e7eb;
+      color: #111827;
+    }
+    #result {
+      margin-top: 1rem;
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+    .correct {
+      color: #15803d;
+    }
+    .incorrect {
+      color: #b91c1c;
+    }
+    details {
+      margin-top: 0.5rem;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .meta {
+      font-size: 0.9rem;
+      color: #6b7280;
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Kviz: Getting Started With French Wine</h1>
+  <div class="meta">
+    Na temelju videolekcije Wine Folly: <em>"Getting Started With French Wine"</em><br>
+    Kviz je zamišljen za samoprovjeru znanja studenata.
+  </div>
+
+  <div class="card">
+    <h2>Upute</h2>
+    <ul>
+      <li>Odgovori na sva pitanja. Neka imaju jedan, a neka više točnih odgovora (naznačeno u pitanju).</li>
+      <li>Klikni na <strong>"Provjeri rezultate"</strong> za bodovanje.</li>
+      <li>Nakon bodovanja možeš otvoriti <strong>"Prikaži točne odgovore"</strong> za detaljan pregled.</li>
+    </ul>
+  </div>
+
+  <form id="quizForm" class="card">
+    <!-- 1 -->
+    <div class="question">
+      <div class="question-title">
+        1. Koja je glavna razlika u načinu označavanja (labeliranja) francuskih vina u odnosu na mnoga vina iz drugih zemalja?
+      </div>
+      <div class="answers">
+        <label><input type="radio" name="q1" value="a"> a) Francuzi označavaju vina primarno prema sorti grožđa.</label>
+        <label><input type="radio" name="q1" value="b"> b) Francuzi označavaju vina primarno prema regiji / apelaciji.</label>
+        <label><input type="radio" name="q1" value="c"> c) Francuzi označavaju vina primarno prema razini šećera (suho, polusuho...).</label>
+        <label><input type="radio" name="q1" value="d"> d) Francuzi uvijek navode ime vinara umjesto regije.</label>
+      </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="question">
+      <div class="question-title">
+        2. Što je <em>apelacija</em> u kontekstu francuskih vina?
+      </div>
+      <div class="answers">
+        <label><input type="radio" name="q2" value="a"> a) Stil vina (npr. rosé, crno vino, pjenušavo).</label>
+        <label><input type="radio" name="q2" value="b"> b) Zakonom definirana regija s pravilima o sortama, uzgoju i proizvodnji vina.</label>
+        <label><input type="radio" name="q2" value="c"> c) Naziv za stare, odležane berbe.</label>
+        <label><input type="radio" name="q2" value="d"> d) Naziv za vina proizvedena samo od jedne sorte grožđa.</label>
+      </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="question">
+      <div class="question-title">
+        3. Koliko otprilike različitih apelacija postoji u Francuskoj?
+      </div>
+      <div class="answers">
+        <label><input type="radio" name="q3" value="a"> a) Oko 30</label>
+        <label><input type="radio" name="q3" value="b"> b) Oko 130</label>
+        <label><input type="radio" name="q3" value="c"> c) Oko 330</label>
+        <label><input type="radio" name="q3" value="d"> d) Više od 1000</label>
+      </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="question">
+      <div class="question-title">
+        4. Koje je opće pravilo o stilovima vina u odnosu na klimu na sjeveru i jugu Francuske?
+      </div>
+      <div class="answers">
+        <label><input type="radio" name="q4" value="a"> a) Sjever proizvodi više crnih vina, jug više bijelih.</label>
+        <label><input type="radio" name="q4" value="b"> b) Sjever se fokusira na bijele, aromatične i pjenušave stilove, a jug na crna vina.</label>
+        <label><input type="radio" name="q4" value="c"> c) Stilovi vina ne ovise o klimi.</label>
+        <label><input type="radio" name="q4" value="d"> d) Jug proizvodi isključivo rosé vina.</label>
+      </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="question">
+      <div class="question-title">
+        5. (Više točnih odgovora) Koje su tri glavne crne sorte na koje se predavač fokusira u južnim regijama Provence, Rhône i Languedoc-Roussillon?
+      </div>
+      <div class="answers">
+        <label><input type="checkbox" name="q5" value="a"> a) Grenache</label>
+        <label><input type="checkbox" name="q5" value="b"> b) Syrah</label>
+        <label><input type="checkbox" name="q5" value="c"> c) Mourvèdre</label>
+        <label><input type="checkbox" name="q5" value="d"> d) Cabernet Sauvignon</label>
+      </div>
+    </div>
+
+    <!-- 6 -->
+    <div class="question">
+      <div class="question-title">
+        6. Koje se crno vino posebno ističe u sjevernom Rhôneu (Crozes-Hermitage, Saint-Joseph) kao tipičan primjer regije?
+      </div>
+      <div class="answers">
+        <label><input type="radio" name="q6" value="a"> a) Pinot Noir</label>
+        <label><input type="radio" name="q6" value="b"> b) Syrah</label>
+        <label><input type="radio" name="q6" value="c"> c) Merlot</label>
+        <label><input type="radio" name="q6" value="d"> d) Gamay Noir</label>
+      </div>
+    </div>
+
+    <!-- 7 -->
+    <div class="question">
+      <div class="question-title">
+        7. Koji stil vina je najpoznatiji za regiju Provence prema predavanju?
+      </div>
+      <div class="answers">
+        <label><input type="radio" name="q7" value="a"> a) Slatka desertna vina</label>
+        <label><input type="radio" name="q7" value="b"> b) Rosé vina</label>
+        <label><input type="radio" name="q7" value="c"> c) Crna vina od Cabernet Sauvignona</label>
+        <label><input type="radio" name="q7" value="d"> d) Isključivo pjenušava vina</label>
+      </div>
+    </div>
+
+    <!-- 8 -->
+    <div class="question">
+      <div class="question-title">
+        8. Koja bijela sorta (poznata i kao Vermentino) se spominje kao poželjna komponenta u Provence rosé vinima zbog svježine i kiselosti?
+      </div>
+      <div class="answers">
+        <label><input type="radio" name="q8" value="a"> a) Chenin Blanc</label>
+        <label><input type="radio" name="q8" value="b"> b) Rolle</label>
+        <label><input type="radio" name="q8" value="c"> c) Sauvignon Blanc</label>
+        <label><input type="radio" name="q8" value="d"> d) Pinot Gris</label>
+      </div>
+    </div>
+
+    <!-- 9 -->
+    <div class="question">
+      <div class="question-title">
+        9. Koje su dvije ključne crne sorte u Bordeauxu, čiji se omjeri razlikuju ovisno o strani rijeke?
+      </div>
+      <div class="answers">
+        <label><input type="radio" name="q9" value="a"> a) Pinot Noir i Gamay</label>
+        <label><input type="radio" name="q9" value="b"> b) Cabernet Sauvignon i Merlot</label>
+        <label><input type="radio" name="q9" value="c"> c) Syrah i Grenache</label>
+        <label><input type="radio" name="q9" value="d"> d) Cabernet Franc i Malbec</label>
+      </div>
+    </div>
+
+    <!-- 10 -->
+    <div class="question">
+      <div class="question-title">
+        10. (Više točnih odgovora) Koje se tri glavne sorte spominju kao ključne u Burgundiji (uključujući Beaujolais)?
+      </div>
+      <div class="answers">
+        <label><input type="checkbox" name="q10" value="a"> a) Pinot Noir</label>
+        <label><input type="checkbox" name="q10" value="b"> b) Chardonnay</label>
+        <label><input type="checkbox" name="q10" value="c"> c) Gamay Noir</label>
+        <label><input type="checkbox" name="q10" value="d"> d) Sauvignon Blanc</label>
+      </div>
+    </div>
+
+    <!-- 11 -->
+    <div class="question">
+      <div class="question-title">
+        11. Kakav se stil vina uglavnom veže uz Gamay Noir u Beaujolaisu prema predavačici?
+      </div>
+      <div class="answers">
+        <label><input type="radio" name="q11" value="a"> a) Teška, izrazito taninska vina s puno drva</label>
+        <label><input type="radio" name="q11" value="b"> b) Sočna, voćna, zabavna crna vina s cvjetnim aromama</label>
+        <label><input type="radio" name="q11" value="c"> c) Slatka desertna vina</label>
+        <label><input type="radio" name="q11" value="d"> d) Isključivo pjenušci</label>
+      </div>
+    </div>
+
+    <!-- 12 -->
+    <div class="question">
+      <div class="question-title">
+        12. Koja se bijela sorta ističe kao „šampion“ Burgundije s vrhunskim primjerima i u hrastovanoj i u nehrastovanoj varijanti?
+      </div>
+      <div class="answers">
+        <label><input type="radio" name="q12" value="a"> a) Riesling</label>
+        <label><input type="radio" name="q12" value="b"> b) Chardonnay</label>
+        <label><input type="radio" name="q12" value="c"> c) Chenin Blanc</label>
+        <label><input type="radio" name="q12" value="d"> d) Sauvignon Blanc</label>
+      </div>
+    </div>
+
+    <!-- 13 -->
+    <div class="question">
+      <div class="question-title">
+        13. (Više točnih odgovora) Koje dvije bijele sorte iz Loire doline predavač posebno ističe, uz Cabernet Franc?
+      </div>
+      <div class="answers">
+        <label><input type="checkbox" name="q13" value="a"> a) Chenin Blanc</label>
+        <label><input type="checkbox" name="q13" value="b"> b) Sauvignon Blanc</label>
+        <label><input type="checkbox" name="q13" value="c"> c) Chardonnay</label>
+        <label><input type="checkbox" name="q13" value="d"> d) Pinot Grigio</label>
+      </div>
+    </div>
+
+    <!-- 14 -->
+    <div class="question">
+      <div class="question-title">
+        14. Koje se dvije mješavine (stilovi) spominju za Alsace kao tipični francuski pristup toj regiji?
+      </div>
+      <div class="answers">
+        <label><input type="radio" name="q14" value="a"> a) Port i Sherry</label>
+        <label><input type="radio" name="q14" value="b"> b) Pinot d’Alsace i Gentil/Edelzwicker</label>
+        <label><input type="radio" name="q14" value="c"> c) Cava i Prosecco</label>
+        <label><input type="radio" name="q14" value="d"> d) Samo čisti Riesling bez mješavina</label>
+      </div>
+    </div>
+
+    <!-- 15 -->
+    <div class="question">
+      <div class="question-title">
+        15. (Više točnih odgovora) Koje se sorte grožđa navode kao ključne za proizvodnju šampanjca?
+      </div>
+      <div class="answers">
+        <label><input type="checkbox" name="q15" value="a"> a) Pinot Noir</label>
+        <label><input type="checkbox" name="q15" value="b"> b) Chardonnay</label>
+        <label><input type="checkbox" name="q15" value="c"> c) Pinot Meunier</label>
+        <label><input type="checkbox" name="q15" value="d"> d) Merlot</label>
+      </div>
+    </div>
+
+    <!-- 16 -->
+    <div class="question">
+      <div class="question-title">
+        16. Što znači oznaka „Blanc de Blancs“ na boci šampanjca?
+      </div>
+      <div class="answers">
+        <label><input type="radio" name="q16" value="a"> a) Pjenušavo vino napravljeno isključivo od crnih sorti.</label>
+        <label><input type="radio" name="q16" value="b"> b) Pjenušavo vino napravljeno isključivo od bijelih sorti.</label>
+        <label><input type="radio" name="q16" value="c"> c) Vino od bijelog i crnog grožđa u jednakim omjerima.</label>
+        <label><input type="radio" name="q16" value="d"> d) Posebno slatko pjenušavo vino.</label>
+      </div>
+    </div>
+
+    <!-- 17 -->
+    <div class="question">
+      <div class="question-title">
+        17. Koji je jedan od ključnih čimbenika kvalitete šampanjca na koji predavač upozorava (vezan uz odležavanje na kvascima – tirage)?
+      </div>
+      <div class="answers">
+        <label><input type="radio" name="q17" value="a"> a) Količina šećera dodana prije druge fermentacije.</label>
+        <label><input type="radio" name="q17" value="b"> b) Duljina vremena koje vino provede na tirageu u podrumu prije degoržiranja.</label>
+        <label><input type="radio" name="q17" value="c"> c) Isključivo godina berbe.</label>
+        <label><input type="radio" name="q17" value="d"> d) Vrsta boce (oblik i boja stakla).</label>
+      </div>
+    </div>
+
+    <!-- 18 -->
+    <div class="question">
+      <div class="question-title">
+        18. Koja izjava NAJBOLJE sažima francuski pristup vinu prema autorici videa?
+      </div>
+      <div class="answers">
+        <label><input type="radio" name="q18" value="a"> a) Fokus je isključivo na jednima sortama i monovarijetalnim vinima.</label>
+        <label><input type="radio" name="q18" value="b"> b) Cilj je uzeti ono što regija daje i majstorski ga iskombinirati u skladne kupaže.</label>
+        <label><input type="radio" name="q18" value="c"> c) Što viša alkoholnost, to bolje vino.</label>
+        <label><input type="radio" name="q18" value="d"> d) Vina se rade prvenstveno za brzu potrošnju bez odležavanja.</label>
+      </div>
+    </div>
+
+    <div>
+      <button type="button" id="checkBtn">Provjeri rezultate</button>
+      <button type="reset" id="resetBtn">Poništi odgovore</button>
+      <div id="result"></div>
+
+      <details>
+        <summary>Prikaži točne odgovore</summary>
+        <ol>
+          <li>q1: b</li>
+          <li>q2: b</li>
+          <li>q3: c</li>
+          <li>q4: b</li>
+          <li>q5: a, b, c</li>
+          <li>q6: b</li>
+          <li>q7: b</li>
+          <li>q8: b</li>
+          <li>q9: b</li>
+          <li>q10: a, b, c</li>
+          <li>q11: b</li>
+          <li>q12: b</li>
+          <li>q13: a, b</li>
+          <li>q14: b</li>
+          <li>q15: a, b, c</li>
+          <li>q16: b</li>
+          <li>q17: b</li>
+          <li>q18: b</li>
+        </ol>
+      </details>
+    </div>
+  </form>
+
+  <script>
+    const correctAnswers = {
+      q1: ['b'],
+      q2: ['b'],
+      q3: ['c'],
+      q4: ['b'],
+      q5: ['a', 'b', 'c'],
+      q6: ['b'],
+      q7: ['b'],
+      q8: ['b'],
+      q9: ['b'],
+      q10: ['a', 'b', 'c'],
+      q11: ['b'],
+      q12: ['b'],
+      q13: ['a', 'b'],
+      q14: ['b'],
+      q15: ['a', 'b', 'c'],
+      q16: ['b'],
+      q17: ['b'],
+      q18: ['b']
+    };
+
+    document.getElementById('checkBtn').addEventListener('click', function() {
+      const form = document.getElementById('quizForm');
+      let score = 0;
+      let total = Object.keys(correctAnswers).length;
+
+      // reset styles
+      const labels = form.querySelectorAll('label');
+      labels.forEach(l => l.classList.remove('correct', 'incorrect'));
+
+      for (const [q, answers] of Object.entries(correctAnswers)) {
+        const inputs = form.querySelectorAll(`[name="${q}"]`);
+        let userAnswers = [];
+
+        inputs.forEach(input => {
+          if (input.checked) {
+            userAnswers.push(input.value);
+          }
+        });
+
+        const isCorrect = userAnswers.length === answers.length &&
+          userAnswers.every(a => answers.includes(a));
+
+        if (isCorrect) {
+          score++;
+          // highlight selected options in green
+          inputs.forEach(input => {
+            if (input.checked) {
+              input.parentElement.classList.add('correct');
+            }
+          });
+        } else {
+          // highlight selected options in red
+          inputs.forEach(input => {
+            if (input.checked) {
+              input.parentElement.classList.add('incorrect');
+            }
+          });
+        }
+      }
+
+      const percent = Math.round((score / total) * 100);
+      const resultDiv = document.getElementById('result');
+      resultDiv.innerHTML = `Rezultat: ${score}/${total} bodova (${percent}%).`;
+    });
+
+    document.getElementById('resetBtn').addEventListener('click', function() {
+      const labels = document.querySelectorAll('label');
+      labels.forEach(l => l.classList.remove('correct', 'incorrect'));
+      document.getElementById('result').textContent = '';
+    });
+  </script>
+</body>
+</html>
